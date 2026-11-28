@@ -1,0 +1,187 @@
+# CV page content (RenderCV-style YAML), rendered at /cv/.
+# Referee contact details are deliberately left out of the public site.
+cv:
+  name: Shardool Kulkarni
+  label: PhD Candidate, Applied Mathematics
+  email: shardool.kulkarni@upc.edu
+  location: Barcelona, Spain
+  summary: >-
+    PhD candidate in applied mathematics developing finite element models of cell migration that couple mechanics,
+    electrochemistry, and intracellular signalling. Doctoral work focuses on how cells integrate competing mechanical,
+    chemical, and electrical cues to decide their direction of motion, combining numerical formulation with calibration
+    against experimental measurements from collaborating laboratories. Interested in postdoctoral work that extends
+    these methods toward predictive models of tissue-scale mechanobiology and biomedical applications.
+
+  sections:
+    Academic Interests:
+      - name: Research interests
+        keywords:
+          - computational cell mechanics
+          - mechanobiology, electrotaxis and durotaxis
+          - intracellular signalling and nonlinear dynamics
+          - finite element methods and numerical PDEs
+          - multiscale and continuum modelling
+          - high-performance scientific computing
+
+    Education:
+      - institution: Universitat Politècnica de Catalunya
+        location: Barcelona, Spain
+        area: Applied Mathematics
+        studyType: PhD
+        start_date: "2021-10"
+        highlights:
+          - "Advisor: [Dr. Pablo Sáez](https://apren.upc.edu/es/professorat/1206731), LaCàN Group."
+          - "Thesis: *Mathematical and Computational Modelling of Single Cell Electrotaxis*. Develops continuum and finite element formulations coupling cytoskeletal mechanics, membrane electrochemistry, and signalling networks to explain directional cell migration observed experimentally."
+          - Thesis submitted October 2026.
+
+      - institution: Universitat Politècnica de Catalunya
+        location: Barcelona, Spain
+        area: Numerical Methods in Engineering (GPA 8.58/10)
+        studyType: Master
+        start_date: "2019-09"
+        end_date: "2021-07"
+        highlights:
+          - "Master's thesis at the Barcelona Supercomputing Center: parallel implementation of Cyclic Reduction for the Thomas algorithm in the BioFVM module of PhysiCell. Advisors: Gaurav Saxena and Miguel Ponce de León."
+
+      - institution: Birla Institute of Technology and Science, Pilani
+        location: Goa, India
+        area: Mechanical Engineering and M.Sc. (Hons.) Physics (GPA 7.6/10)
+        studyType: B.E. (Hons.)
+        start_date: "2013-08"
+        end_date: "2018-07"
+
+    Experience:
+      - company: Universitat Politècnica de Catalunya, LaCàN Group
+        position: Doctoral Researcher
+        location: Barcelona, Spain
+        start_date: "2021-10"
+        highlights:
+          - "**Competing taxis.** Co-developed an active-gel FE model that reproduces spreading, mesenchymal and amoeboid migration with one parameter set, and gave the first analysis of chemotaxis versus durotaxis. *J. Mech. Phys. Solids* (2023)."
+          - "**Electrotaxis direction.** Explained why cell types migrate to opposite electrodes: receptor zeta potential and competition between the Cdc42 and PI3K pathways set the direction, in an FE model coupling receptor electromigration, Rho GTPase signalling and active-gel mechanics. First author, *iScience* (2025)."
+          - "**Competing electrical and mechanical cues.** Showed that an electric field can override and reverse mechanotaxis when receptors signal through PI3K or Cdc42, but not through Rac1. *PLOS Comput. Biol.* (2026)."
+          - "**Field-induced calcium gradients.** Developed a 2D Kirchhoff–Nernst–Planck FE solver (intracellular, membrane and extracellular domains) coupled to calcium dynamics. It reproduces the experimentally observed calcium polarity and the effect of blocking chloride channel. Two manuscripts in preparation."
+
+      - company: Barcelona Supercomputing Center
+        position: Master's thesis project, group of Dr. Alfonso Valencia
+        url: https://www.bsc.es/valencia-alfonso
+        location: Barcelona, Spain
+        start_date: "2020-10"
+        end_date: "2021-07"
+        highlights:
+          - "Implemented a parallel Cyclic Reduction solver in C++ for the BioFVM module of PhysiCell using OpenMP and MPI; benchmarked on the MareNostrum HPC cluster and contributed to the open-source project. Advisors: Gaurav Saxena and Miguel Ponce de León."
+
+      - company: Indian Institute of Technology, Kanpur
+        position: Research Associate, advisor Dr. M.K. Verma
+        url: http://home.iitk.ac.in/~mkv/Site/Welcome.html
+        location: Kanpur, India
+        start_date: "2018-08"
+        end_date: "2019-06"
+        highlights:
+          - "Co-developed LUXUM, since released as TEJAS, an open-source parallel FDTD electromagnetic solver for microwave and optical applications; validated against commercial FDTD codes and presented the annual project review at ISRO SAC STC."
+
+      - company: Indian Institute of Technology, Bombay
+        position: Research Intern, advisor Dr. Bhalchandra Puranik
+        url: http://www.me.iitb.ac.in/faculty/53/profile/
+        location: Mumbai, India
+        start_date: "2017-07"
+        end_date: "2017-12"
+        highlights:
+          - "Performed continuum CFD simulations of nozzle flows in OpenFOAM as part of a hybrid CFD–DSMC framework for modelling the continuum–rarefied transition."
+
+    Publications:
+      - title: Computational insights on the interplay between electrotaxis and mechanotaxis
+        publisher: PLOS Computational Biology 22(7), e1014511
+        releaseDate: "2026"
+        url: https://doi.org/10.1371/journal.pcbi.1014511
+        summary: "P. Sáez, **S. Kulkarni**, C.O. Nunes, M. Zhao, E.H. Barriga"
+
+      - title: Competing signaling pathways control electrotaxis
+        publisher: iScience 28(5), 112329
+        releaseDate: "2025"
+        url: https://doi.org/10.1016/j.isci.2025.112329
+        summary: "**S. Kulkarni**, F. Tebar, C. Rentero, M. Zhao, P. Sáez"
+
+      - title: A computational model for early cell spreading, migration, and competing taxis
+        publisher: Journal of the Mechanics and Physics of Solids 179, 105390
+        releaseDate: "2023"
+        url: https://doi.org/10.1016/j.jmps.2023.105390
+        summary: "J. Betorz, G.R. Bokil, S.M. Deshpande, **S. Kulkarni**, D.R. Araya, C. Venturini, P. Sáez"
+
+    Manuscripts in Preparation:
+      - bullet: "**S. Kulkarni**, P. Sáez. Computational modeling of single-cell electrochemistry under electric field stimulation. In preparation."
+      - bullet: "**S. Kulkarni**, P. Sáez. A computational model of calcium polarity in cells exposed to electric fields (working title). In preparation."
+
+    Open Source Projects:
+      - name: Electrotaxis simulator (MATLAB)
+        url: https://www.mathworks.com/matlabcentral/fileexchange/166511-electrotaxis_1d
+        summary: Interactive application accompanying the iScience (2025) study, released on the MATLAB Central File Exchange so that other laboratories can run the model with their own membrane and signalling parameters.
+
+      - name: Electrotaxis and durotaxis simulator (MATLAB)
+        url: https://www.mathworks.com/matlabcentral/fileexchange/183177-electrotaxis_durotaxis_simulator
+        summary: Companion application to the PLOS Computational Biology (2026) study, released on the MATLAB Central File Exchange.
+
+      - name: PhysiCell / BioFVM
+        url: https://github.com/MathCancer/PhysiCell
+        summary: Contributed a parallel Cyclic Reduction diffusion solver (C++, OpenMP and MPI) to the open-source project.
+
+      - name: In-house finite element solvers
+        summary: Coupled mechano-electro-chemical models of cell migration (MATLAB, with Python post-processing), and an algebraic multigrid solver (Ruge–Stüben, Python) for elliptic PDE discretizations.
+
+    Talks:
+      - bullet: "IUTAM Symposium on Cellular Mechanobiology, Seville, June 2024. Short talk, student grant awarded: *Competing signaling pathways control electrotaxis*."
+      - bullet: "2nd Mechano-Biology of Cancer Summer School, Barcelona, Sept 2022. Short talk and poster: *A computational model of competing taxis during cell migration*."
+      - bullet: "9th World Congress of Biomechanics, Taipei, July 2022. Short talk, student travel bursary: *A model of electrotaxis driven by electromigration of charged membrane components*."
+
+    Schools and Workshops:
+      - bullet: "UKACM–SEMNI Autumn School, Data-Centric Engineering in Computational Mechanics (Sept 2024)."
+      - bullet: "Isaac Newton Institute for Mathematical Sciences, University of Cambridge: Active Mechanics, from Single Cells to Cell Layers, Tissues and Development (SPLW02), Sept 2023."
+      - bullet: "PATC Systems Workshop, CUDA Programming for HPC, Barcelona Supercomputing Center (Feb 2021)."
+
+    Awards:
+      - title: FPI Predoctoral Fellowship
+        date: "2021"
+        awarder: Spanish Ministry of Science and Innovation
+        summary: Competitive national research grant awarded for the doctoral thesis project (2020 call, awarded 2021).
+
+      - title: IUTAM Student Grant
+        date: "2024"
+        awarder: IUTAM Symposium on Cellular Mechanobiology
+
+      - title: World Congress of Biomechanics Student Travel Bursary
+        date: "2022"
+        awarder: 9th World Congress of Biomechanics
+
+      - title: Selected to present the LUXUM FDTD solver at the ISRO SAC STC annual review
+        date: "2018"
+
+      - title: DST-INSPIRE Scholarship
+        date: "2013"
+        awarder: Department of Science and Technology, Government of India
+
+    Skills:
+      - name: Scientific computing
+        level: advanced
+        keywords: [finite element methods, numerical PDEs, multiscale modelling, nonlinear solvers, multigrid methods]
+      - name: Programming
+        level: advanced
+        keywords: [MATLAB, Python]
+      - name: Programming
+        level: proficient
+        keywords: [C++, Bash]
+      - name: High-performance computing
+        keywords: [OpenMP, MPI, parallel algorithm design, cluster environments (MareNostrum, IITK HPC)]
+      - name: Simulation and workflow tools
+        keywords: [PhysiCell, OpenFOAM, Git, LaTeX, ParaView, Gmsh]
+      - name: Commercial FEA
+        level: familiar
+        keywords: [ANSYS, ABAQUS]
+
+    Languages:
+      - name: English
+        summary: Fluent
+      - name: Hindi
+        summary: Native
+      - name: Marathi
+        summary: Native
+      - name: Spanish
+        summary: Beginner

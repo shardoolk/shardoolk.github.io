@@ -1,0 +1,9 @@
+# Social links shown on the home page, in this order.
+# Keys are defined by the jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+email: shardool.kulkarni@upc.edu
+scholar_userid: hxMuWNEAAAAJ
+orcid_id: 0000-0002-1008-2172
+linkedin_username: shardoolkulkarni
+github_username: shardoolk
+cv_pdf: /assets/pdf/Shardool_Kulkarni_CV.pdf
+# rss_icon: true # uncomment once the blog has posts

@@ -1,0 +1,4 @@
+# Map a co-author's last name (lowercase) to a URL so their name links on the publications page.
+"saez":
+  - firstname: ["Pablo", "P."]
+    url: https://apren.upc.edu/es/professorat/1206731
